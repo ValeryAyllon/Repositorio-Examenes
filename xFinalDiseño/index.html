@@ -1,0 +1,485 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#073b91">
+  <meta name="description" content="Descubre tecnología para cada momento: televisores, móviles, informática y mucho más.">
+  <title>Samsung — Tecnología para cada momento</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="utility-row">
+          <nav class="utility-links" aria-label="Enlaces informativos">
+            <a href="#novedades">Noticias</a>
+            <span aria-hidden="true">|</span>
+            <a href="#nosotros">Acerca de Samsung</a>
+        </nav>
+        <a class="brand" href="#" aria-label="Samsung, inicio">SAMSUNG</a>
+        <div class="account-links">
+          <a href="pages/account/index.html">Iniciar sesión</a>
+          <span aria-hidden="true">·</span>
+          <a href="#ayuda">Ayuda con mi pedido</a>
+          <a class="cart-link" href="pages/shop/index.html" aria-label="Bolsa de compra, cero artículos">
+            Bolsa <span class="cart-count">0</span>
+          </a>
+        </div>
+      </div>
+      <div class="search-row">
+        <form class="search-form" role="search">
+          <label class="sr-only" for="site-search">Buscar productos y videos</label>
+          <input id="site-search" type="search" placeholder="Buscar">
+          <button type="submit" aria-label="Buscar">⌕</button>
+        </form>
+      </div>
+      <nav class="main-nav" aria-label="Navegación principal">
+        <div class="product-menu-item">
+          <button class="product-menu-trigger" id="product-menu-trigger" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="product-menu">Comprar productos</button>
+          <div class="product-mega-menu" id="product-menu" hidden>
+            <div class="product-menu-categories" id="product-menu-categories"></div>
+            <div class="product-menu-bottom">
+              <section class="product-menu-help">
+                <h2 id="product-menu-help-title"></h2>
+                <nav id="product-menu-help-links" aria-label="Ayuda para comprar"></nav>
+              </section>
+              <section class="recently-viewed">
+                <h2 id="recently-viewed-title"></h2>
+                <div class="recently-viewed-placeholder" aria-hidden="true"></div>
+              </section>
+            </div>
+          </div>
+        </div>
+        <a id="business-solutions-link" href="pages/business/index.html">Soluciones empresariales</a>
+        <div class="connected-life-item">
+        <a class="connected-life-trigger" id="connected-life-trigger" href="pages/connected-life/index.html">Vida conectada</a>
+          <div class="connected-life-menu" id="connected-life-menu" hidden>
+            <nav id="connected-life-links" aria-label="Vida conectada"></nav>
+          </div>
+        </div>
+        <a href="pages/account/index.html">Mi cuenta</a>
+        <a href="#ayuda">Soporte</a>
+      </nav>
+    </div>
+    <div class="business-site-header" hidden>
+      <div class="business-header-inner">
+        <div class="business-header-tools">
+          <nav id="business-header-utility" aria-label="Business utility links"></nav>
+          <div class="business-header-search" role="search">
+            <label class="sr-only" for="business-search">Search</label>
+            <input id="business-search" type="search" placeholder="Search">
+            <button type="button" aria-label="Search">⌕</button>
+          </div>
+        </div>
+        <div class="business-header-main">
+          <a class="business-brand" id="business-brand" href="#contenido" data-close-business></a>
+          <nav id="business-header-nav" aria-label="Business navigation"></nav>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="blue-band">
+    <section class="latest-showcase" id="latest-showcase" aria-label="Lo último de Samsung" hidden>
+      <article class="latest-camera-card">
+        <div class="latest-camera-copy">
+          <h2 id="latest-camera-title"></h2>
+          <p id="latest-camera-description"></p>
+        </div>
+        <img id="latest-camera-image" src="" alt="">
+      </article>
+      <article class="latest-phones-card">
+        <div class="latest-phones-copy">
+          <p id="latest-phones-kicker"></p>
+          <h2 id="latest-phones-title"></h2>
+          <p id="latest-phones-description"></p>
+        </div>
+        <img id="latest-phones-image" src="" alt="">
+      </article>
+      <aside class="latest-side-card">
+        <div class="latest-twitter-tile" aria-label="Twitter">
+          <svg viewBox="0 0 100 80" aria-hidden="true">
+            <path d="M8 43c11 1 17-6 21-16 2-5 3-10 3-15 7 12 16 19 29 20 9-11 26-14 40-7-6 2-10 6-12 11 4 0 8-1 12-4-4 8-10 12-18 15-6 17-20 27-40 27-14 0-26-5-35-14 11 2 20 0 27-5-12-1-21-5-27-12z"></path>
+          </svg>
+        </div>
+        <a class="latest-side-link" id="latest-side-link" href="#videos">
+          <span id="latest-side-title"></span>
+          <span aria-hidden="true">›</span>
+        </a>
+      </aside>
+    </section>
+  </div>
+  <main id="contenido" class="page-shell">
+    <nav class="category-nav" aria-label="Categorías de productos">
+      <a class="selected" href="#novedades" data-latest-category aria-current="page">Lo último</a>
+      <a href="pages/televisions/index.html" data-category="televisions" aria-expanded="false" aria-controls="category-submenu">Televisión y video</a>
+      <a href="pages/mobile/index.html" data-category="mobile" aria-expanded="false" aria-controls="category-submenu">Móvil</a>
+      <a href="pages/photo/index.html" data-category="photo" aria-expanded="false" aria-controls="category-submenu">Foto</a>
+      <a href="pages/computing/index.html" data-category="computing" aria-expanded="false" aria-controls="category-submenu">Informática</a>
+      <a href="pages/appliances/index.html" data-category="appliances" aria-expanded="false" aria-controls="category-submenu">Electrodomésticos</a>
+      <div class="category-submenu" id="category-submenu" hidden>
+        <span class="category-submenu-label">IR A:</span>
+        <nav id="category-submenu-links" aria-label="Productos de la categoría seleccionada"></nav>
+      </div>
+    </nav>
+
+    <section class="promo-banner" id="tienda" aria-label="Promoción de temporada">
+      <div class="promo-copy">
+        <h1 id="promo-title"></h1>
+        <p id="promo-description"></p>
+        <a class="promo-button" id="promo-link" href="#videos"></a>
+      </div>
+      <div class="device-scene">
+        <img class="promo-devices-image" id="promo-devices-image" src="" alt="">
+      </div>
+    </section>
+
+    <section class="community is-club" id="conecta" aria-label="Comunidad Samsung">
+      <aside class="community-nav">
+        <a class="active" href="pages/community/index.html" data-panel="comunidad" aria-current="page"><span class="nav-icon" aria-hidden="true">▰</span> Samsung Nation</a>
+        <a href="pages/social/index.html" data-panel="social"><span class="nav-icon" aria-hidden="true">f</span> Facebook</a>
+        <a href="pages/twitter/index.html" data-panel="twitter"><span class="nav-icon twitter-nav-icon" aria-hidden="true"><svg viewBox="0 0 100 80"><path d="M8 43c11 1 17-6 21-16 2-5 3-10 3-15 7 12 16 19 29 20 9-11 26-14 40-7-6 2-10 6-12 11 4 0 8-1 12-4-4 8-10 12-18 15-6 17-20 27-40 27-14 0-26-5-35-14 11 2 20 0 27-5-12-1-21-5-27-12z"></path></svg></span> Twitter</a>
+        <a href="pages/photos/index.html" data-panel="fotos"><span class="nav-icon" aria-hidden="true">▧</span> Fotos</a>
+        <a href="pages/videos/index.html" data-panel="videos"><span class="nav-icon" aria-hidden="true">▣</span> Videos</a>
+        <a href="pages/reviews/index.html" data-panel="resenas"><span class="nav-icon" aria-hidden="true">★</span> Reseñas</a>
+        <a href="pages/buzz/index.html" data-panel="ideas"><span class="nav-icon" aria-hidden="true">▤</span> Buzz</a>
+      </aside>
+
+      <div class="community-content" id="videos">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow blue-eyebrow">INSPÍRATE CON SAMSUNG</p>
+            <h2 id="panel-title">Videos</h2>
+            <p id="panel-description">Consejos, ideas y novedades para sacar más partido a tu tecnología. Elige un video y descubre algo nuevo.</p>
+          </div>
+          <span class="content-mark" aria-hidden="true">n<span>+</span></span>
+        </div>
+
+        <section class="club-panel" aria-labelledby="club-title">
+          <div class="club-copy">
+            <div class="club-title-row">
+              <h2 id="club-title">Únete a Samsung Nation</h2>
+              <sup id="club-badge">BETA</sup>
+            </div>
+            <p><span id="club-description">Forma parte de nuestro emocionante programa de fidelización social, donde ganarás insignias, ascenderás de nivel y te divertirás descubriendo todo lo que Samsung.com tiene para ofrecer.</span> <a class="club-info-link" id="club-info-link" href="#conecta">Más información.</a></p>
+          </div>
+          <a class="club-join-button" id="club-join-button" href="#mi-cuenta">Join Now <span aria-hidden="true">▶</span></a>
+        </section>
+
+        <div class="video-layout">
+          <div class="video-column">
+            <div class="video-player" id="video-player">
+              <div class="video-scene" aria-hidden="true">
+                <div class="video-orbit orbit-one"></div>
+                <div class="video-orbit orbit-two"></div>
+                <div class="video-device"></div>
+                <span class="scene-caption">EXPLORA · CREA · CONECTA</span>
+              </div>
+              <button class="play-button" type="button" aria-label="Reproducir video" aria-pressed="false">
+                <span class="play-symbol" aria-hidden="true">▶</span>
+              </button>
+              <div class="player-controls">
+                <span class="control-play" aria-hidden="true">▶</span>
+                <span class="time-current">00:00</span>
+                <div class="progress-track"><span></span></div>
+                <span>02:18</span>
+                <span class="volume-icon" aria-hidden="true">◖</span>
+                <span class="fullscreen-icon" aria-hidden="true">□</span>
+              </div>
+              <p class="player-status" aria-live="polite"></p>
+            </div>
+            <div class="carousel-heading">
+              <h3>Más historias para descubrir</h3>
+              <div class="carousel-controls">
+                <button class="carousel-button" type="button" data-direction="-1" aria-label="Videos anteriores">‹</button>
+                <button class="carousel-button" type="button" data-direction="1" aria-label="Más videos">›</button>
+              </div>
+            </div>
+            <div class="video-strip" aria-label="Videos recomendados" aria-live="polite"></div>
+          </div>
+
+          <aside class="featured-story">
+            <div class="phone-feature" aria-hidden="true"><div class="feature-screen"><span>09:41</span><i></i><b></b><small>☼　▣　◉</small></div></div>
+            <p class="feature-label" id="featured-label">HISTORIA DESTACADA</p>
+            <h3 id="featured-title">Un mundo de posibilidades, en tu mano.</h3>
+            <p id="featured-description">Ligero, intuitivo y preparado para seguirte el ritmo. Conoce funciones pensadas para hacer cada día un poco más sencillo.</p>
+            <a class="text-link" id="featured-link" href="#moviles">Conoce más <span aria-hidden="true">→</span></a>
+          </aside>
+        </div>
+
+        <section class="photos-panel" aria-labelledby="photos-title">
+          <h2 id="photos-title"></h2>
+          <div class="photos-feature-grid">
+            <figure class="photos-main">
+              <img id="photos-feature-image" src="" alt="">
+            </figure>
+            <aside class="photos-story">
+              <div class="ces-logo" role="img" aria-label="International CES">
+                <span>International</span>
+                <strong>CES</strong>
+              </div>
+              <p class="photos-label" id="photos-label"></p>
+              <h3 id="photos-feature-title"></h3>
+              <p class="photos-description" id="photos-feature-description"></p>
+              <a class="photos-visit-link" id="photos-visit-link" href="" target="_blank" rel="noopener noreferrer"></a>
+            </aside>
+          </div>
+          <h3 class="photos-gallery-title" id="photos-gallery-title"></h3>
+          <div class="photos-carousel">
+            <button class="photos-arrow" type="button" data-direction="-1" aria-label="Ver fotos anteriores">‹</button>
+            <div class="photos-strip" id="photos-strip" aria-label="Galería de fotos" aria-live="polite"></div>
+            <button class="photos-arrow" type="button" data-direction="1" aria-label="Ver más fotos">›</button>
+          </div>
+        </section>
+
+        <section class="twitter-panel" aria-labelledby="twitter-panel-title">
+          <header class="twitter-panel-heading">
+            <h2 id="twitter-panel-title">Twitter</h2>
+            <p id="twitter-panel-subtitle"></p>
+          </header>
+          <section class="twitter-latest" aria-label="Último tuit">
+            <svg class="twitter-bird" viewBox="0 0 100 80" aria-hidden="true">
+              <path d="M8 43c11 1 17-6 21-16 2-5 3-10 3-15 7 12 16 19 29 20 9-11 26-14 40-7-6 2-10 6-12 11 4 0 8-1 12-4-4 8-10 12-18 15-6 17-20 27-40 27-14 0-26-5-35-14 11 2 20 0 27-5-12-1-21-5-27-12z"></path>
+            </svg>
+            <div class="twitter-latest-message" id="twitter-latest-message"></div>
+          </section>
+          <section class="twitter-trends" aria-labelledby="twitter-trends-title">
+            <div class="twitter-section-heading">
+              <h3 id="twitter-trends-title"></h3>
+              <p id="twitter-trends-hint"></p>
+            </div>
+            <div class="twitter-topics-grid" id="twitter-topics"></div>
+          </section>
+          <div class="twitter-choice-groups">
+            <section class="twitter-choice-group" aria-labelledby="twitter-accounts-title">
+              <h3 id="twitter-accounts-title"></h3>
+              <p id="twitter-accounts-hint"></p>
+              <div class="twitter-account-grid" id="twitter-accounts"></div>
+            </section>
+            <section class="twitter-choice-group twitter-team-group" aria-labelledby="twitter-team-title">
+              <h3 id="twitter-team-title"></h3>
+              <p id="twitter-team-hint"></p>
+              <div class="twitter-team-grid" id="twitter-team"></div>
+            </section>
+          </div>
+          <section class="twitter-compose">
+            <h3 id="twitter-compose-title"></h3>
+            <textarea id="twitter-compose-text" rows="4" maxlength="280" aria-label="Escribe un tuit"></textarea>
+          </section>
+        </section>
+
+        <section class="buzz-panel" aria-labelledby="buzz-title">
+          <header class="buzz-heading">
+            <h2 id="buzz-title"></h2>
+            <p id="buzz-subtitle"></p>
+          </header>
+          <div class="buzz-grid">
+            <div class="buzz-featured-list" id="buzz-featured-list"></div>
+            <div class="buzz-related-list" id="buzz-related-list"></div>
+          </div>
+        </section>
+
+        <section class="reviews-panel" aria-labelledby="reviews-title">
+          <header class="buzz-heading">
+            <h2 id="reviews-title"></h2>
+            <p id="reviews-subtitle"></p>
+          </header>
+          <div class="buzz-grid">
+            <div class="buzz-featured-list" id="reviews-featured-list"></div>
+            <div class="buzz-related-list" id="reviews-related-list"></div>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <section class="monthly-promo" id="monthly-promo" aria-labelledby="monthly-title" hidden>
+      <div class="monthly-art" aria-hidden="true">
+        <img class="monthly-tablet-image" src="./xFinalDiseño/images/samsung-galaxy-tab.svg" alt="" width="196" height="161">
+        <span class="monthly-badge" id="monthly-badge" aria-label="Insignia 2026"><span class="badge-stars" aria-hidden="true">★★★</span><small>MEJOR VALORADO<br><span id="monthly-badge-label">2026</span></small></span>
+      </div>
+      <div class="monthly-copy">
+        <h2 id="monthly-title">Promoción de este mes</h2>
+        <p class="monthly-description" id="monthly-description"></p>
+        <p class="monthly-details"><span id="monthly-details-prefix"></span> <a class="monthly-link" id="monthly-link" href="#tienda"></a>.</p>
+      </div>
+    </section>
+
+    <section class="account-login-page" id="account-login-page" aria-labelledby="account-page-title" hidden>
+      <div class="account-breadcrumb">
+        <a id="account-breadcrumb-link" href="#conecta">Mi cuenta</a>
+        <span aria-hidden="true">&gt;</span>
+      </div>
+      <div class="account-title-bar">
+        <div class="account-title-inner">
+          <h2 id="account-page-title"></h2>
+        </div>
+      </div>
+      <div class="account-page-content">
+        <section class="account-hero" aria-labelledby="account-hero-title">
+          <div class="account-hero-copy">
+            <h1 id="account-hero-title"></h1>
+            <ul id="account-benefits"></ul>
+          </div>
+          <img id="account-hero-image" src="./xFinalDiseño/images/account-bridge.svg" alt="">
+        </section>
+        <section class="account-providers" aria-labelledby="account-provider-prompt">
+          <div class="account-provider-heading">
+            <h2 id="account-provider-prompt"></h2>
+            <button id="account-help" type="button" aria-label="Información sobre las opciones de inicio de sesión">?</button>
+          </div>
+          <div class="account-provider-list" id="account-provider-list"></div>
+          <p class="account-status" id="account-status" role="status" aria-live="polite" hidden></p>
+        </section>
+        <div class="account-options">
+          <section>
+            <h2 id="account-no-account"></h2>
+            <a id="account-create-link" href="#crear-cuenta"></a>
+            <p><span id="account-distributor-note"></span> <a id="account-distributor-link" href="#distribuidores"></a></p>
+          </section>
+          <section>
+            <h2 id="account-has-account"></h2>
+            <a id="account-sign-in-link" href="#iniciar-sesion"></a>
+          </section>
+        </div>
+        <div class="account-footnotes" id="account-footnotes"></div>
+      </div>
+    </section>
+
+    <section class="business-page" id="business-page" aria-label="Samsung Business" hidden>
+      <div class="business-page-inner">
+        <section class="business-hero" aria-labelledby="business-hero-title">
+          <img id="business-hero-image" src="" alt="">
+          <div class="business-hero-copy">
+            <p class="business-hero-kicker" id="business-hero-kicker"></p>
+            <p class="business-hero-subtitle" id="business-hero-subtitle"></p>
+            <h1 id="business-hero-title"></h1>
+            <p class="business-hero-description" id="business-hero-description"></p>
+            <a class="business-register-link" id="business-hero-link" href="#business-innovations"></a>
+          </div>
+          <div class="business-hero-dots" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        </section>
+
+        <h2 class="business-tagline" id="business-tagline"></h2>
+        <section class="business-products-box" id="business-products" aria-labelledby="business-products-title">
+          <h2 id="business-products-title"></h2>
+          <p id="business-products-description"></p>
+          <div class="business-product-grid" id="business-product-grid"></div>
+        </section>
+
+        <section class="business-feature-grid" id="business-innovations" aria-label="Business resources"></section>
+
+        <div class="business-detail-grid">
+          <div class="business-detail-main">
+            <section class="business-oem" aria-labelledby="business-oem-title">
+              <h2 id="business-oem-title"></h2>
+              <p id="business-oem-description"></p>
+              <a class="business-text-link" id="business-oem-link" href="#business-contact"></a>
+            </section>
+            <section class="business-components" aria-labelledby="business-components-title">
+              <h2 id="business-components-title"></h2>
+              <div class="business-components-grid" id="business-components-grid"></div>
+            </section>
+          </div>
+          <aside class="business-detail-aside">
+            <section class="business-contact" id="business-contact" aria-labelledby="business-contact-title">
+              <h2 id="business-contact-title"></h2>
+              <p id="business-contact-question"></p>
+              <a class="business-text-link" id="business-contact-support" href="#business-contact"></a>
+              <p id="business-sales-question"></p>
+              <a class="business-text-link" id="business-sales-link" href="#business-contact"></a>
+              <span id="business-sales-phone"></span>
+            </section>
+            <section class="business-partner" id="business-why" aria-labelledby="business-partner-title">
+              <h2 id="business-partner-title"></h2>
+              <p id="business-partner-description"></p>
+              <a class="business-text-link" id="business-partner-link" href="#business-why"></a>
+            </section>
+          </aside>
+        </div>
+
+        <div class="business-bottom-grid">
+          <section class="business-solutions" id="business-solutions" aria-labelledby="business-solutions-title">
+            <h2 id="business-solutions-title"></h2>
+            <div class="business-solution-art" role="img" aria-label="Historias de clientes y soluciones Samsung"></div>
+            <p id="business-solutions-description"></p>
+            <nav id="business-solutions-links" aria-label="Industry solutions"></nav>
+          </section>
+          <section class="business-about" aria-labelledby="business-about-title">
+            <h2 id="business-about-title"></h2>
+            <div class="business-about-content">
+              <div class="business-about-art" role="img" aria-label="Samsung corporate gallery"></div>
+              <nav id="business-about-links" aria-label="About Samsung"></nav>
+            </div>
+          </section>
+        </div>
+      </div>
+
+      <footer class="business-footer" id="business-footer">
+        <div class="business-footer-inner">
+          <nav id="business-footer-contact" aria-label="Business contact links"></nav>
+          <nav id="business-footer-legal" aria-label="Legal and site links"></nav>
+          <p id="business-footer-copyright"></p>
+        </div>
+      </footer>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="nosotros">
+    <div class="footer-inner">
+      <div class="footer-columns">
+        <section>
+          <h2>Quiénes</h2>
+          <a href="#nosotros">Acerca de Samsung</a>
+          <a href="#equipo">Empleo y carreras</a>
+          <a href="#impacto">Sostenibilidad</a>
+          <a href="#noticias">Noticias</a>
+          <a href="#inversores">Inversionistas</a>
+        </section>
+        <section>
+          <h2>Tienda</h2>
+          <a href="pages/shop/index.html">Comprar productos</a>
+          <a href="#pedidos">Mis pedidos</a>
+          <a href="#ayuda">Ayuda con pedidos</a>
+          <a href="#pedidos">Rastrear un pedido</a>
+        </section>
+        <section class="footer-products">
+          <h2>Lo que hacemos</h2>
+          <div class="footer-product-grid">
+            <section><h3>TV + video</h3><a href="pages/televisions/index.html">Televisores</a><a href="pages/televisions/index.html">Blu-ray y DVD</a><a href="pages/televisions/index.html">Audio para el hogar</a><a href="pages/televisions/index.html">Sistemas de cine</a><a href="pages/televisions/index.html">Proyectores</a></section>
+            <section><h3>Móvil</h3><a href="pages/mobile/index.html">Teléfonos Galaxy</a><a href="pages/mobile/index.html">Tabletas</a><a href="pages/mobile/index.html">Accesorios</a><a href="pages/computing/index.html">Computadoras</a><a href="pages/mobile/index.html">Relojes inteligentes</a></section>
+            <section><h3>Foto</h3><a href="pages/photo/index.html">Cámaras</a><a href="pages/photo/index.html">Cámaras compactas</a><a href="pages/photo/index.html">Videocámaras</a><a href="pages/photo/index.html">Memorias</a></section>
+            <section><h3>Informática</h3><a href="pages/computing/index.html">Portátiles</a><a href="pages/computing/index.html">Equipos todo en uno</a><a href="pages/computing/index.html">Tabletas</a><a href="pages/computing/index.html">Monitores</a><a href="pages/computing/index.html">Almacenamiento</a></section>
+            <section><h3>Electrodomésticos</h3><a href="pages/appliances/index.html">Lavadoras</a><a href="pages/appliances/index.html">Refrigeradores</a><a href="pages/appliances/index.html">Microondas</a><a href="pages/appliances/index.html">Lavavajillas</a><a href="pages/appliances/index.html">Cocinas</a><a href="pages/appliances/index.html">Aspiradoras</a><a href="pages/appliances/index.html">Iluminación LED</a></section>
+          </div>
+        </section>
+        <section>
+          <h2>¿Cómo podemos ayudarte?</h2>
+          <a href="#soporte">Soporte para productos</a>
+          <a href="#registro">Registra tu producto</a>
+          <a href="#reparaciones">Reparaciones y garantía</a>
+          <a href="#guias">Manuales y descargas</a>
+          <a href="#soporte">Centros de servicio</a>
+          <a href="#pedidos">Seguimiento de pedidos</a>
+          <a href="#ayuda">Preguntas frecuentes</a>
+          <a href="#tiendas">Encuentra una tienda</a>
+          <a href="#accesibilidad">Accesibilidad</a>
+          <a href="#contacto">Contáctanos</a>
+          <form class="footer-search" role="search">
+            <label class="sr-only" for="footer-search">Buscar en el sitio</label>
+            <input id="footer-search" type="search" placeholder="Search">
+            <button type="submit" aria-label="Buscar">⌕</button>
+          </form>
+        </section>
+      </div>
+      <div class="footer-bottom">
+        <div class="follow-links"><span>Síguenos:</span><a href="pages/social/index.html" aria-label="Facebook">f</a><a href="pages/twitter/index.html" aria-label="Twitter">t</a><a href="pages/videos/index.html" aria-label="YouTube">▶</a><a href="pages/social/index.html" aria-label="Google Plus">g+</a></div>
+        <nav aria-label="Enlaces legales"><a href="#negocios">Negocios</a><a href="#aplicaciones">Aplicaciones</a><a href="#privacidad">Privacidad</a><a href="#legal">Legal</a><a href="#mapa">Mapa del sitio</a><a href="#rss">RSS</a><a class="footer-locale" href="#idioma"><span class="us-flag" aria-hidden="true"></span>EE.UU. / Inglés</a></nav>
+        <p>Copyright © 1995-2012 Samsung. Todos los derechos reservados.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

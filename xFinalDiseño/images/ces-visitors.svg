@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180">
+  <defs>
+    <linearGradient id="booth" x2="0" y2="1"><stop stop-color="#d7eff0"/><stop offset=".4" stop-color="#2b7898"/><stop offset="1" stop-color="#142539"/></linearGradient>
+  </defs>
+  <rect width="320" height="180" fill="#32434b"/>
+  <rect x="12" y="13" width="296" height="112" fill="url(#booth)"/>
+  <path d="M31 34h145v58H31z" fill="#102b46"/>
+  <path d="M40 43h127v40H40z" fill="#e1e9d8"/>
+  <path d="M201 28h84v72h-84z" fill="#172f48"/>
+  <path d="M208 36h70v52h-70z" fill="#77c5d5"/>
+  <path d="M28 115h264" stroke="#d4d5ce" stroke-width="5"/>
+  <circle cx="91" cy="107" r="13" fill="#d29b79"/>
+  <path d="M73 122h38l12 58H60z" fill="#253b52"/>
+  <circle cx="183" cy="105" r="12" fill="#c58d70"/>
+  <path d="M165 119h39l12 61h-65z" fill="#6c3e38"/>
+  <path d="M66 180l-6-44m56 44 2-43m32 43 2-46m66 46-9-46" stroke="#20252d" stroke-width="8"/>
+</svg>

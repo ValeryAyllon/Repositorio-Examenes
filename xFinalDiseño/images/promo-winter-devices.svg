@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 240" fill="none">
+  <defs>
+    <linearGradient id="tvFrame" x1="25" y1="0" x2="470" y2="145" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#f8fbff"/>
+      <stop offset=".48" stop-color="#c5d5e0"/>
+      <stop offset="1" stop-color="#536779"/>
+    </linearGradient>
+    <linearGradient id="snowSky" x1="80" y1="0" x2="380" y2="145" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1b3562"/>
+      <stop offset=".48" stop-color="#85b8d7"/>
+      <stop offset="1" stop-color="#f2f8fc"/>
+    </linearGradient>
+    <linearGradient id="snowHills" x1="110" y1="68" x2="380" y2="150" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff"/>
+      <stop offset=".55" stop-color="#d8eaf3"/>
+      <stop offset="1" stop-color="#9fc6dc"/>
+    </linearGradient>
+    <linearGradient id="laptopBase" x1="135" y1="159" x2="505" y2="214" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#eff4f7"/>
+      <stop offset=".55" stop-color="#9fadb8"/>
+      <stop offset="1" stop-color="#556574"/>
+    </linearGradient>
+    <linearGradient id="tabletFrame" x1="576" y1="42" x2="686" y2="199" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#e9f1f5"/>
+      <stop offset=".5" stop-color="#8798a5"/>
+      <stop offset="1" stop-color="#354451"/>
+    </linearGradient>
+    <clipPath id="tvScreen">
+      <path d="M37 0h407v125H37z"/>
+    </clipPath>
+    <clipPath id="laptopScreen">
+      <path d="M107 86h328l31 87H80z"/>
+    </clipPath>
+    <clipPath id="tabletScreen">
+      <path d="m570 60 88-15 25 134-88 16z"/>
+    </clipPath>
+  </defs>
+
+  <path d="M20-18h454v153c0 8-7 14-15 14H35c-8 0-15-6-15-14V-18Z" fill="#263746"/>
+  <path d="M27-15h440v143H27z" fill="url(#tvFrame)"/>
+  <g clip-path="url(#tvScreen)">
+    <path d="M37 0h407v125H37z" fill="url(#snowSky)"/>
+    <circle cx="361" cy="31" r="13" fill="#fff5d5" opacity=".85"/>
+    <path d="M37 78 117 44l55 34 66-56 79 58 45-31 82 44v42H37V78Z" fill="#718eaa"/>
+    <path d="m37 88 71-29 54 34 76-42 68 43 57-30 81 44v24H37V88Z" fill="url(#snowHills)"/>
+    <path d="M37 106c68-22 115-4 174-15 69-13 128 5 233-11v45H37v-19Z" fill="#f7fcff"/>
+    <path d="M79 45h4v22h-4zM72 52h18v3H72zM286 43h4v28h-4zM277 51h20v3h-20z" fill="#314e69"/>
+    <path d="m80 42 1-13 1 13M287 40l1-15 1 15" stroke="#314e69" stroke-width="2"/>
+    <circle cx="177" cy="90" r="5" fill="#bb5e50"/>
+    <path d="m176 95-1 13m1-8-7 6m7-5 7 5m-8 2-4 8m5-8 4 8" stroke="#394a61" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="199" cy="88" r="4" fill="#d58c59"/>
+    <path d="m199 92 1 11m0-7-6 4m6-4 6 3m-6 4-3 7m3-7 4 7" stroke="#394a61" stroke-width="2" stroke-linecap="round"/>
+    <path d="M37 120h407v8H37z" fill="#fff"/>
+  </g>
+  <path d="M191 149h116l22 17H170l21-17Z" fill="url(#tvFrame)"/>
+  <path d="M158 164h181v7H158z" rx="3" fill="#aebbc4"/>
+
+  <path d="m102 83 331 1 39 94H68l34-95Z" fill="#172533"/>
+  <path d="m107 88 328 1 31 84H79l28-85Z" fill="#dce8ee"/>
+  <g clip-path="url(#laptopScreen)">
+    <path d="M78 83h390v96H78z" fill="url(#snowSky)"/>
+    <circle cx="391" cy="104" r="8" fill="#fff4d5"/>
+    <path d="m76 139 63-28 47 23 62-39 62 37 44-27 79 38v40H76v-44Z" fill="#8aa7bb"/>
+    <path d="m76 148 78-26 48 24 61-28 68 35 59-28 63 18v38H76v-33Z" fill="#f5fbfe"/>
+    <circle cx="249" cy="141" r="3" fill="#c8654f"/>
+    <path d="m249 144-1 8m0-5-4 3m4-3 4 3" stroke="#3b4e60" stroke-width="1.5" stroke-linecap="round"/>
+    <circle cx="266" cy="140" r="3" fill="#d3955e"/>
+    <path d="m266 143 1 8m0-5-4 3m4-3 4 3" stroke="#3b4e60" stroke-width="1.5" stroke-linecap="round"/>
+  </g>
+  <path d="m76 173 398 1 55 35c4 3 2 7-5 7H39c-7 0-8-4-3-7l40-36Z" fill="url(#laptopBase)"/>
+  <path d="m123 179 292 1 22 17H108l15-18Z" fill="#718392" opacity=".8"/>
+  <path d="m151 183 227 1 18 11H137l14-12Z" stroke="#d3dce2" stroke-width="1.5" opacity=".8"/>
+  <path d="m211 200 65 1 6 5h-77l6-6Z" fill="#e6edf1" opacity=".8"/>
+
+  <g transform="rotate(-8 627 120)">
+    <rect x="562" y="39" width="130" height="173" rx="11" fill="url(#tabletFrame)"/>
+    <rect x="568" y="45" width="118" height="161" rx="8" fill="#172635"/>
+    <g clip-path="url(#tabletScreen)">
+      <path d="m555 56 135-23 31 168-135 23z" fill="#b9e2f5"/>
+      <circle cx="655" cy="87" r="20" fill="#fff8df"/>
+      <path d="m557 132 45-29 30 28 39-41 48 53v74H567l-10-85Z" fill="#8bb4ca"/>
+      <path d="m561 148 53-18 25 24 40-20 41 36 4 48-148 26-15-96Z" fill="#f8fcff"/>
+      <path d="m625 146 2-14h26l2 14" stroke="#6b8799" stroke-width="3" stroke-linecap="round"/>
+      <circle cx="640" cy="155" r="10" fill="#fff"/>
+      <circle cx="640" cy="140" r="7" fill="#fff"/>
+      <circle cx="638" cy="139" r="1" fill="#374b5e"/>
+      <circle cx="643" cy="139" r="1" fill="#374b5e"/>
+      <path d="m640 141 4 1-4 2" fill="#e38b4e"/>
+      <path d="M637 146h7m-11 7h3m12 0h3m-15 5h3m10 0h3" stroke="#92b7c8" stroke-width="1.4" stroke-linecap="round"/>
+    </g>
+    <circle cx="627" cy="207" r="2" fill="#8496a3"/>
+  </g>
+  <path d="M4 227c110-12 227-6 322-1 110 6 258-8 389-2" stroke="#bce8fb" stroke-width="2" opacity=".65"/>
+</svg>

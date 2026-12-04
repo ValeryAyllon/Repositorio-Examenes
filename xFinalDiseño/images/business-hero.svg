@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="500" viewBox="0 0 1280 500" fill="none">
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="1280" y2="500" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#DCE8EA"/>
+      <stop offset=".52" stop-color="#B9D0D5"/>
+      <stop offset="1" stop-color="#7798A5"/>
+    </linearGradient>
+    <linearGradient id="window" x1="670" y1="52" x2="1180" y2="420" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#A5D9E7"/>
+      <stop offset=".52" stop-color="#547F91"/>
+      <stop offset="1" stop-color="#243F57"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="682" y1="221" x2="960" y2="382" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#58BDD8"/>
+      <stop offset="1" stop-color="#143F67"/>
+    </linearGradient>
+    <linearGradient id="shirt" x1="980" y1="221" x2="1179" y2="488" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E9F0EF"/>
+      <stop offset="1" stop-color="#95B5BB"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#wall)" d="M0 0h1280v500H0z"/>
+  <path fill="#E8EFF0" d="M530 0h750v416H530z"/>
+  <path fill="url(#window)" d="M650 40h540v324H650z"/>
+  <path fill="#DCE9E8" fill-opacity=".26" d="M682 57h224v290H682z"/>
+  <path fill="#B4D3D7" fill-opacity=".3" d="M921 57h237v290H921z"/>
+  <path stroke="#EAF2F1" stroke-width="9" d="M912 40v324M650 199h540"/>
+  <path fill="#456E76" fill-opacity=".5" d="M682 302c68-83 111-47 166-113 43 47 76 41 130 96 58-62 116-42 180 2v60H682v-45Z"/>
+  <path fill="#365C66" fill-opacity=".72" d="M682 329c63-54 101-26 155-73 47 41 84 25 133 63 58-41 121-32 188 3v25H682v-18Z"/>
+  <path fill="#AEBFC0" d="M540 366h740v27H540z"/>
+  <path fill="#718A90" d="M602 393h617v15H602z"/>
+  <path fill="#D8E0DF" d="M0 407h1280v93H0z"/>
+  <path fill="#BCC9C8" d="M0 407h1280v12H0z"/>
+  <path fill="#EAF0EF" d="M616 390h374l-17 16H630z"/>
+  <path fill="#263741" d="M662 216h318v177H662z"/>
+  <path fill="#F0F5F4" d="M673 227h296v153H673z"/>
+  <path fill="url(#screen)" d="M683 238h276v131H683z"/>
+  <path fill="#F4F7F5" fill-opacity=".85" d="M708 262h101v10H708zM708 282h155v6H708zM708 296h133v6H708z"/>
+  <path fill="#69CEE0" fill-opacity=".9" d="M708 322h50v32h-50zM765 310h53v44h-53zM825 296h52v58h-52z"/>
+  <path fill="#CED9D8" d="M799 393h45v25h-45z"/>
+  <path fill="#87999C" d="M775 416h95v7h-95z"/>
+  <path fill="#172C37" d="M1013 300c4-37 33-63 66-63 40 0 68 31 68 72v47h-134v-56Z"/>
+  <path fill="#D49B75" d="M1040 191c-4-38 19-64 51-65 33-1 54 23 54 59 0 40-22 70-52 70-28 0-48-28-53-64Z"/>
+  <path fill="#263944" d="M1037 185c-3-39 18-68 53-69 27 0 49 17 57 43-18-8-32-14-53-10-19 4-36 19-57 36Z"/>
+  <path fill="url(#shirt)" d="M1009 300c24-22 50-31 81-31 35 0 67 15 91 42l56 189H963l46-200Z"/>
+  <path fill="#D49B75" d="M1007 314c-31 12-55 38-79 74l-37 49 20 17 62-43 50-59-16-38Z"/>
+  <path fill="#F0C3A2" d="m911 425-22 11-27-13c-10-5-21 1-17 10l21 32c5 8 18 11 28 6l30-17-13-29Z"/>
+  <path fill="#D49B75" d="M1004 343c-13 22-27 40-43 57l-41 25 15 20 55-17c24-11 45-31 60-55l-46-30Z"/>
+  <path fill="#F0C3A2" d="m933 417-23 4-23-18c-9-7-21-3-19 7l12 35c3 9 15 15 26 12l34-10-7-30Z"/>
+  <path fill="#D3DDD9" d="M245 371h245v121H245z"/>
+  <path fill="#AABBB7" d="M273 391h188v14H273zM273 419h188v7H273zM273 435h150v7H273z"/>
+  <path fill="#69858B" d="M362 316c21-26 55-39 91-31 33 8 56 34 62 70l14 92H336l26-131Z"/>
+  <path fill="#E5A981" d="M382 263c-4-31 13-54 39-56 27-2 47 17 49 48 2 33-14 57-39 58-24 1-45-20-49-50Z"/>
+  <path fill="#293F49" d="M379 258c-3-31 12-55 40-58 20-2 40 9 49 28-25-4-43 6-63 24l-23 19-3-13Z"/>
+  <path fill="#EFF3F0" d="M349 365c25-26 49-36 79-37 31-1 60 14 82 40l-8 80H335l14-83Z"/>
+  <path fill="#D5A27E" d="M505 379c17 3 35 11 49 23l44 38-12 17-57-26-41-26 17-26Z"/>
+  <path fill="#EAB995" d="m578 440 18 7 19-13c7-5 16-2 15 6l-9 27c-2 7-11 12-20 10l-28-7 5-30Z"/>
+  <path fill="#829A9C" d="M170 485h398v11H170z"/>
+  <path fill="#B6C5C3" d="M199 496h16v4h-16zM523 496h16v4h-16z"/>
+  <path fill="#7DA9B2" fill-opacity=".55" d="M0 0h510v500H0z"/>
+</svg>

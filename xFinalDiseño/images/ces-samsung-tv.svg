@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 550">
+  <defs>
+    <linearGradient id="screen" x2="1" y2="1">
+      <stop stop-color="#6f7184"/>
+      <stop offset=".48" stop-color="#d492c0"/>
+      <stop offset=".5" stop-color="#211c26"/>
+      <stop offset=".62" stop-color="#07080a"/>
+      <stop offset="1" stop-color="#573d60"/>
+    </linearGradient>
+    <linearGradient id="silver" x2="0" y2="1">
+      <stop stop-color="#f0f1f0"/>
+      <stop offset=".28" stop-color="#9c9e9c"/>
+      <stop offset=".54" stop-color="#3e4141"/>
+      <stop offset=".76" stop-color="#a8aaa8"/>
+      <stop offset="1" stop-color="#585b5a"/>
+    </linearGradient>
+    <linearGradient id="stand" x2="0" y2="1">
+      <stop stop-color="#e0e1e2"/>
+      <stop offset="1" stop-color="#333638"/>
+    </linearGradient>
+    <filter id="soft">
+      <feGaussianBlur stdDeviation="13"/>
+    </filter>
+  </defs>
+  <rect width="960" height="550" fill="#222426"/>
+  <rect width="960" height="225" fill="url(#screen)"/>
+  <path d="M0 37h960M0 67h960M0 99h960M0 130h960M0 164h960" stroke="#fff" stroke-opacity=".08" stroke-width="2"/>
+  <path d="M0 215h960v35H0z" fill="#050607"/>
+  <path d="M80 267c156-34 310-54 400-53s244 19 400 53v71c-176 19-624 19-800 0z" fill="#111314"/>
+  <path d="M90 272c165-26 271-39 390-39s224 13 390 39v50c-167 21-613 21-780 0z" fill="url(#stand)"/>
+  <ellipse cx="480" cy="332" rx="340" ry="33" fill="#f3f4f3" opacity=".24" filter="url(#soft)"/>
+  <path d="M220 347h520l-61 56H281z" fill="#424647"/>
+  <path d="M284 383h392l-21 25H305z" fill="url(#stand)"/>
+  <path d="M250 438h460l95 112H155z" fill="url(#silver)"/>
+  <path d="M0 473c215-32 335-47 480-47s265 15 480 47v77H0z" fill="#17191a" opacity=".74"/>
+  <rect x="381" y="296" width="198" height="43" rx="17" fill="#d8dadd" opacity=".94"/>
+  <text x="480" y="326" text-anchor="middle" fill="#101214" font-family="Arial,sans-serif" font-size="26" font-weight="700" letter-spacing="3">SAMSUNG</text>
+</svg>

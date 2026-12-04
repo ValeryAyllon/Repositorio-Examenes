@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180">
+  <defs>
+    <linearGradient id="wall" x2="0" y2="1"><stop stop-color="#27364e"/><stop offset="1" stop-color="#627a84"/></linearGradient>
+    <linearGradient id="display" x2="1" y2="1"><stop stop-color="#9be0dd"/><stop offset=".5" stop-color="#e2a2b3"/><stop offset="1" stop-color="#77bde1"/></linearGradient>
+  </defs>
+  <rect width="320" height="180" fill="url(#wall)"/>
+  <path d="M0 142h320v38H0z" fill="#242a32"/>
+  <rect x="31" y="19" width="258" height="130" rx="4" fill="#10171c" stroke="#d1d3d0" stroke-width="4"/>
+  <rect x="39" y="27" width="242" height="114" fill="url(#display)"/>
+  <rect x="50" y="39" width="54" height="43" fill="#f3e7d4" opacity=".9"/>
+  <rect x="112" y="39" width="67" height="43" fill="#77b7ca"/>
+  <rect x="187" y="39" width="81" height="43" fill="#4d6e91"/>
+  <rect x="50" y="90" width="76" height="39" fill="#395d83"/>
+  <rect x="134" y="90" width="60" height="39" fill="#f5cb91"/>
+  <rect x="202" y="90" width="66" height="39" fill="#db718f"/>
+  <path d="M131 150h58l10 20H121z" fill="#727a7c"/>
+</svg>

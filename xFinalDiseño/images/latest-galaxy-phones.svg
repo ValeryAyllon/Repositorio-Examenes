@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="420" viewBox="0 0 620 420" fill="none">
+  <defs>
+    <linearGradient id="background" x1="25" y1="0" x2="599" y2="420" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#11182D"/>
+      <stop offset=".52" stop-color="#354C7B"/>
+      <stop offset="1" stop-color="#11192C"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="214" y1="57" x2="420" y2="367" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0B76B5"/>
+      <stop offset=".48" stop-color="#56B6D7"/>
+      <stop offset="1" stop-color="#E9F3F4"/>
+    </linearGradient>
+    <linearGradient id="screenBack" x1="117" y1="88" x2="295" y2="350" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#244E92"/>
+      <stop offset=".54" stop-color="#8BD8F0"/>
+      <stop offset="1" stop-color="#F0F6F4"/>
+    </linearGradient>
+    <linearGradient id="silver" x1="100" y1="50" x2="292" y2="380" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F2F4F4"/>
+      <stop offset=".48" stop-color="#9DA7AF"/>
+      <stop offset="1" stop-color="#E9EDEE"/>
+    </linearGradient>
+    <linearGradient id="black" x1="298" y1="33" x2="491" y2="387" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#89939C"/>
+      <stop offset=".16" stop-color="#171D25"/>
+      <stop offset=".82" stop-color="#323943"/>
+      <stop offset="1" stop-color="#0E1318"/>
+    </linearGradient>
+    <filter id="shadow" x="49" y="13" width="488" height="404" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="11"/>
+    </filter>
+  </defs>
+  <path fill="url(#background)" d="M0 0h620v420H0z"/>
+  <circle cx="488" cy="69" r="152" fill="#709DCC" fill-opacity=".08"/>
+  <ellipse cx="311" cy="383" fill="#000" fill-opacity=".52" filter="url(#shadow)" rx="216" ry="17"/>
+  <g transform="rotate(-7 200 215)">
+    <rect x="91" y="44" width="189" height="333" rx="26" fill="#11161C"/>
+    <rect x="97" y="50" width="177" height="321" rx="22" fill="url(#silver)"/>
+    <rect x="108" y="75" width="155" height="267" rx="3" fill="url(#screenBack)"/>
+    <path fill="#E8F7F9" fill-opacity=".83" d="M111 244c36-16 66-8 91 5 19 10 38 7 61-1v94H108v-70l3-28Z"/>
+    <path fill="#F9FFFF" fill-opacity=".92" d="M214 135c-23 29-34 51-29 75 4 17 20 24 24 42 5 23-8 44-27 68 36-16 62-42 58-67-3-18-19-27-25-47-7-23 0-48 18-75-7-4-13-3-19 4Z"/>
+    <path fill="#26313D" d="M174 59h23a7 7 0 0 1 7 7v2h-37v-2a7 7 0 0 1 7-7Z"/>
+    <circle cx="151" cy="64" r="3" fill="#3C4B57"/>
+    <circle cx="199" cy="357" r="12" stroke="#66727C" stroke-width="2"/>
+    <circle cx="199" cy="357" r="5" fill="#C5CBD0"/>
+  </g>
+  <g transform="rotate(3 394 210)">
+    <rect x="291" y="27" width="206" height="365" rx="29" fill="url(#black)"/>
+    <rect x="300" y="37" width="188" height="345" rx="23" fill="#070C13"/>
+    <rect x="311" y="70" width="166" height="281" rx="3" fill="url(#screen)"/>
+    <path fill="#DDF5F8" fill-opacity=".95" d="M312 258c34-20 62-20 91-4 23 12 43 14 74 1v96H311l1-93Z"/>
+    <path fill="#FAFFFF" fill-opacity=".93" d="M411 169c-31 34-42 62-32 89 6 17 25 28 30 48 6 22-4 45-27 69 44-18 71-46 65-74-3-20-26-33-30-56-4-23 7-50 30-78-11-8-24-7-36 2Z"/>
+    <text x="332" y="112" fill="#fff" font-family="Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="2">SAMSUNG</text>
+    <text x="328" y="174" fill="#fff" font-family="Arial, sans-serif" font-size="37" font-weight="300">12:45</text>
+    <text x="331" y="193" fill="#EAF9FC" font-family="Arial, sans-serif" font-size="10">THU, NOV 15</text>
+    <rect x="365" y="53" width="54" height="5" rx="2.5" fill="#202830"/>
+    <circle cx="392" cy="367" r="12" stroke="#68727B" stroke-width="2"/>
+    <circle cx="392" cy="367" r="5" fill="#202830"/>
+  </g>
+</svg>

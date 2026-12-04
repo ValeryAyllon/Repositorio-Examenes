@@ -1,0 +1,726 @@
+{
+  "sections": {
+    "comunidad": {
+      "title": "Únete a Samsung Nation",
+      "description": "Forma parte de nuestro emocionante programa de fidelización social, donde ganarás insignias, ascenderás de nivel y te divertirás descubriendo todo lo que Samsung.com tiene para ofrecer.",
+      "story": "Únete a Samsung Nation y descubre todo lo que Samsung.com tiene para ofrecer.",
+      "badge": "BETA",
+      "infoLabel": "Más información.",
+      "infoHref": "#conecta",
+      "joinLabel": "Join Now",
+      "joinHref": "#mi-cuenta"
+    },
+    "social": {
+      "title": "Redes sociales",
+      "description": "Encuentra novedades, recomendaciones y conversaciones en nuestros canales.",
+      "story": "Conecta con ideas que inspiran."
+    },
+    "twitter": {
+      "title": "Twitter",
+      "description": "Nuestro último tuit de @SamsungTweets",
+      "story": "Lo mejor sucede cuando compartimos."
+    },
+    "fotos": {
+      "title": "Fotografías",
+      "description": "Una galería de momentos, lugares e ideas capturados desde nuevas perspectivas.",
+      "story": "Mira el mundo desde otro ángulo."
+    },
+    "videos": {
+      "title": "Videos",
+      "description": "Consejos, ideas y novedades para sacar más partido a tu tecnología. Elige un video y descubre algo nuevo.",
+      "story": "Un mundo de posibilidades, en tu mano."
+    },
+    "resenas": {
+      "title": "Reseñas de Samsung",
+      "description": "Opiniones y análisis de productos Samsung para ayudarte a elegir.",
+      "story": "Lee reseñas sobre diseño, rendimiento y funciones."
+    },
+    "ideas": {
+      "title": "Buzz about Samsung",
+      "description": "Artículos, reseñas e historias sobre Samsung procedentes de fuentes de noticias fiables.",
+      "story": "Noticias y opiniones sobre tecnología Samsung."
+    }
+  },
+  "featuredStory": {
+    "label": "HISTORIA DESTACADA",
+    "title": "Un mundo de posibilidades, en tu mano.",
+    "description": "Ligero, intuitivo y preparado para seguirte el ritmo. Conoce funciones pensadas para hacer cada día un poco más sencillo.",
+    "linkLabel": "Conoce más",
+    "href": "#moviles"
+  },
+  "monthlyPromotion": {
+    "title": "Promoción de este mes",
+    "descriptionStart": "Desbloquea la",
+    "descriptionHighlight": "insignia de Mejor Valorada",
+    "descriptionMiddle": "para tener la oportunidad de ganar una",
+    "product": "Galaxy Tab 2 10.1",
+    "detailsStart": "Accede a Samsung Members y descubre",
+    "linkLabel": "productos mejor valorados",
+    "linkHref": "#tienda",
+    "badge": "2026"
+  },
+  "storeBanner": {
+    "titleLines": [
+      "Take Advantage of",
+      "Online Deals at Samsung.com"
+    ],
+    "description": "Skip the lines and buy it directly from Samsung.",
+    "buttonLabel": "Shop Online Now",
+    "href": "pages/shop/index.html",
+    "image": "./xFinalDiseño/images/promo-winter-devices.svg",
+    "alt": "Televisor, portátil y tableta Samsung mostrando una escena invernal."
+  },
+  "latestShowcase": {
+    "camera": {
+      "title": "Comparte tus mejores fotos al instante.",
+      "description": "Obtén más información sobre la cámara inteligente WB250.",
+      "image": "./xFinalDiseño/images/latest-camera.svg",
+      "alt": "Cámara compacta blanca con lente óptico desplegado."
+    },
+    "phones": {
+      "kicker": "La gran novedad ya está aquí",
+      "title": "Descubre nuestros teléfonos Galaxy.",
+      "description": "Diseñados para compartir, crear y disfrutar.",
+      "image": "./xFinalDiseño/images/latest-galaxy-phones.svg",
+      "alt": "Dos teléfonos inteligentes Galaxy con pantallas luminosas."
+    },
+    "sideFeature": {
+      "title": "Videocámara QF20 SwitchGrip Full HD",
+      "href": "#videos"
+    }
+  },
+  "accountPage": {
+    "breadcrumb": "Mi cuenta",
+    "title": "Iniciar sesión",
+    "heroTitle": "Iniciar sesión en Mi Samsung",
+    "heroImage": "./xFinalDiseño/images/account-bridge.svg",
+    "heroAlt": "Dispositivos Samsung frente a un puente iluminado al anochecer",
+    "benefits": [
+      "Garantía extendida para productos registrados*",
+      "Últimas actualizaciones y descargas",
+      "Consejos y mejoras para el uso del producto",
+      "Registra tu producto para tener la oportunidad de ganar*."
+    ],
+    "providerPrompt": "Para iniciar sesión de la forma más sencilla, utilice una de estas cuentas:",
+    "helpLabel": "Información sobre las opciones de inicio de sesión",
+    "providers": [
+      { "label": "Facebook", "mark": "f", "style": "facebook" },
+      { "label": "Twitter", "mark": "twitter", "style": "twitter" },
+      { "label": "Google", "mark": "Google", "style": "google" },
+      { "label": "Yahoo!", "mark": "Yahoo!", "style": "yahoo" },
+      { "label": "LinkedIn", "mark": "in", "style": "linkedin" },
+      { "label": "Windows Live", "mark": "▦", "style": "windows-live" }
+    ],
+    "noAccountPrompt": "¿No tienes ninguna de estas cuentas?",
+    "createAccountLabel": "Crea una cuenta de Samsung.",
+    "distributorNote": "Si eres un distribuidor de dispositivos móviles y estás creando una cuenta por primera vez,",
+    "distributorLinkLabel": "haz clic aquí.",
+    "hasAccountPrompt": "¿Ya tienes una cuenta de Samsung?",
+    "signInLabel": "Iniciar sesión aquí",
+    "footnotes": [
+      "* Lo sentimos, actualmente no ofrecemos garantía extendida para teléfonos móviles, tabletas ni productos reacondicionados.",
+      "* Lo sentimos, el sorteo no está disponible para registros de teléfonos celulares, tabletas ni productos reacondicionados. Consulte las reglas."
+    ],
+    "demoNotice": "Esta es una vista de demostración: no inicia sesión ni conecta con servicios externos."
+  },
+  "businessPage": {
+    "brand": "SAMSUNG",
+    "utilityLinks": [
+      { "label": "NOTICIAS", "href": "#business-footer" },
+      { "label": "ACERCA DE SAMSUNG", "href": "#business-about-title" },
+      { "label": "INICIAR SESIÓN", "href": "#account-login-page", "account": true }
+    ],
+    "navigation": [
+      { "label": "PRODUCTS", "href": "#business-products" },
+      { "label": "SOLUTIONS", "href": "#business-solutions" },
+      { "label": "WHY SAMSUNG", "href": "#business-why" },
+      { "label": "CONTACT US", "href": "#business-contact" },
+      { "label": "CONSUMER", "href": "#contenido", "exit": true }
+    ],
+    "hero": {
+      "image": "./xFinalDiseño/images/business-hero.svg",
+      "alt": "Dos profesionales conversan en una oficina moderna con soluciones Samsung.",
+      "kicker": "INNOVATION #2,427",
+      "subtitle": "Easy Access to Smart Business Solutions",
+      "title": "Samsung Innovations can help maximize productivity",
+      "description": "Keep your company ahead of the tech curve with access to an exclusive collection of white papers, case studies, webinars and more.",
+      "linkLabel": "Register now",
+      "href": "#business-innovations"
+    },
+    "tagline": "It’s our business to make yours more productive.",
+    "productsTitle": "Build your business around Samsung",
+    "productsDescription": "Ya sean nuestras galardonadas impresoras láser a color, monitores de alto rendimiento, soluciones de visualización comerciales o nuestra completa gama de portátiles, Samsung es la opción inteligente para hacer crecer su negocio.",
+    "products": [
+      {
+        "title": "Monitores",
+        "description": "Monitores de alto rendimiento diseñados para su negocio.",
+        "visual": "monitor",
+        "links": [{ "label": "Más información", "href": "#business-contact" }]
+      },
+      {
+        "title": "Portátiles",
+        "description": "Los ordenadores portátiles Samsung te permiten llevar la productividad contigo a dondequiera que vayas.",
+        "visual": "laptop",
+        "links": [{ "label": "Más información", "href": "#business-contact" }]
+      },
+      {
+        "title": "Impresoras",
+        "description": "Las galardonadas impresoras de Samsung son líderes en productividad de impresión.",
+        "visual": "printer",
+        "links": [{ "label": "Más información", "href": "#business-contact" }]
+      },
+      {
+        "title": "Soluciones de señalización",
+        "description": "Señalización digital y aplicaciones profesionales.",
+        "visual": "signage",
+        "links": [{ "label": "Más información", "href": "#business-contact" }]
+      },
+      {
+        "title": "Tabletas",
+        "description": "La movilidad se une a la potencia de un ordenador de sobremesa, para que puedas trabajar en cualquier lugar.",
+        "visual": "tablet",
+        "links": [
+          { "label": "Tabletas", "href": "#business-contact" },
+          { "label": "Galaxy Tabs", "href": "#business-contact" },
+          { "label": "Galaxy Note", "href": "#business-contact" }
+        ]
+      },
+      {
+        "title": "Virtualización",
+        "description": "Eficiente. Seguro. Colaborativo. Modernice su negocio con la nube.",
+        "visual": "virtualization",
+        "links": [{ "label": "Pantallas en la nube para dispositivos Chrome", "href": "#business-contact" }]
+      },
+      {
+        "title": "Decodificador",
+        "description": "Los decodificadores Samsung ofrecen la mejor tecnología para las necesidades de sus clientes. Descubra nuestra completa gama de receptores y grabadoras de vídeo digital (DVR).",
+        "visual": "receiver",
+        "links": [{ "label": "Más información", "href": "#business-contact" }]
+      },
+      {
+        "title": "Memoria y almacenamiento",
+        "description": "Samsung ofrece soluciones rápidas y flexibles para todas sus necesidades de almacenamiento.",
+        "visual": "storage",
+        "links": [{ "label": "Memoria y almacenamiento", "href": "#business-contact" }]
+      },
+      {
+        "title": "Televisión de hostelería",
+        "description": "Los televisores HD de Samsung son la mejor opción para sus valiosos invitados.",
+        "visual": "hospitality",
+        "links": [{ "label": "Más información", "href": "#business-contact" }]
+      },
+      {
+        "title": "Telecomunicaciones",
+        "description": "Samsung es líder en la creación de sistemas de comunicación empresarial. Encuentre soluciones para impulsar el crecimiento de su negocio.",
+        "visual": "telecom",
+        "links": [{ "label": "Sistemas de telecomunicaciones para comunicaciones empresariales", "href": "#business-contact" }]
+      },
+      {
+        "title": "Atención médica",
+        "description": "Disfrute de servicios médicos más fáciles, precisos y rápidos, así como de diagnósticos por imágenes, gracias a los equipos digitales de Samsung.",
+        "visual": "medical",
+        "links": [{ "label": "Más información", "href": "#business-contact" }]
+      }
+    ],
+    "features": [
+      {
+        "title": "Samsung Innovations",
+        "description": "Obtén acceso instantáneo a una colección exclusiva de estudios de caso, informes técnicos, seminarios web y noticias del sector que te proporcionarán las herramientas necesarias para gestionar tu negocio de forma más inteligente.",
+        "visual": "innovation",
+        "linkLabel": "Regístrate en Samsung Innovations.",
+        "href": "#business-contact"
+      },
+      {
+        "title": "Socios en innovación",
+        "description": "Explora las oportunidades de crecimiento que ofrece un líder mundial en tecnología y soluciones empresariales.",
+        "visual": "partners",
+        "linkLabel": "Más información",
+        "href": "#business-why"
+      },
+      {
+        "title": "Centro de descargas",
+        "description": "Encuentra manuales, controladores, preguntas frecuentes y otras herramientas de soporte en un solo lugar.",
+        "visual": "downloads",
+        "linkLabel": "Visita el Centro de Descargas",
+        "href": "#business-contact"
+      },
+      {
+        "title": "Centro de Innovación",
+        "description": "Explore los informes técnicos que comparten información sobre tecnología e industria, y revise los estudios de caso sobre el pensamiento innovador que ofrecemos a nuestros clientes empresariales.",
+        "visual": "center",
+        "linkLabel": "Más información",
+        "href": "#business-why"
+      }
+    ],
+    "oem": {
+      "title": "OEM Solutions",
+      "description": "Las soluciones tecnológicas OEM de Samsung le permiten mantenerse a la vanguardia con componentes rápidos y confiables, como pantallas, semiconductores, unidades de disco y lógica de sistema que impulsan los dispositivos electrónicos de consumo más populares del mercado actual. Además, gracias a nuestra capacidad para fabricar nuevos productos con rapidez, Samsung es su socio para el futuro.",
+      "linkLabel": "Más información"
+    },
+    "componentsTitle": "Components",
+    "components": [
+      {
+        "title": "Compresor",
+        "description": "Samsung sigue siendo pionera en la innovación tecnológica en la industria de los compresores alternativos y rotativos.",
+        "linkLabel": "Más información"
+      },
+      {
+        "title": "Fibra óptica",
+        "description": "La fibra óptica monomodo de Samsung es la opción preferida para las redes ópticas actuales y futuras. Descubra lo que podemos hacer por usted.",
+        "linkLabel": "Más información"
+      }
+    ],
+    "contact": {
+      "title": "Contact Us",
+      "supportQuestion": "¿Necesitas ayuda con tus productos?",
+      "supportLink": "Soporte técnico",
+      "salesQuestion": "Cómo comprar productos Samsung Business.",
+      "salesLink": "Consultas de ventas",
+      "salesPhone": "o llame al 1-866-SAM-4BIZ."
+    },
+    "partner": {
+      "title": "Partner with a Technology Leader",
+      "description": "Descubre cómo Samsung ayuda a las empresas a conectar su tecnología con nuestros productos galardonados y únete a nuestra colaboración.",
+      "linkLabel": "Conoce el STC"
+    },
+    "solutions": {
+      "title": "Solutions",
+      "description": "En Samsung, no solo nos dedicamos a tu negocio, sino que nos apasiona. Queremos verte prosperar. Por eso, creamos todas y cada una de nuestras soluciones innovadoras pensando en tu empresa.",
+      "links": [
+        { "label": "Negocios", "href": "#business-products" },
+        { "label": "Atención médica", "href": "#business-products" },
+        { "label": "Educación", "href": "#business-products" },
+        { "label": "Gobierno", "href": "#business-products" }
+      ]
+    },
+    "about": {
+      "title": "About Samsung",
+      "links": [
+        { "label": "Bienvenido a Samsung", "href": "#business-about-title" },
+        { "label": "Más", "href": "#business-about-title" },
+        { "label": "Perfil corporativo", "href": "#business-about-title" },
+        { "label": "Relaciones con los inversores", "href": "#business-about-title" },
+        { "label": "Informes de sostenibilidad", "href": "#business-about-title" },
+        { "label": "Área de negocios", "href": "#business-about-title" },
+        { "label": "Gestión", "href": "#business-about-title" }
+      ]
+    },
+    "footer": {
+      "contactLinks": [
+        "Contáctenos (Teléfono 1-866-SAM-4BIZ)",
+        "Consulta en línea",
+        "Correo electrónico"
+      ],
+      "legalLinks": [
+        "Noticias",
+        "Acerca de Samsung",
+        "Boletín informativo",
+        "Privacidad",
+        "Legal",
+        "Contáctanos",
+        "Mapa del sitio",
+        "EE. UU. / Inglés"
+      ],
+      "copyright": "Copyright © 1995-2013 SAMSUNG. Todos los derechos reservados."
+    }
+  },
+  "categoryNavigation": [
+    {
+      "id": "televisions",
+      "title": "Televisión y video",
+      "description": "Explora televisores, reproductores y sistemas de cine en casa.",
+      "links": [
+        { "label": "Televisores", "href": "#televisores" },
+        { "label": "Reproductores de Blu-ray y DVD", "href": "#televisores" },
+        { "label": "Sistemas de cine en casa", "href": "#televisores" }
+      ]
+    },
+    {
+      "id": "mobile",
+      "title": "Móvil",
+      "description": "Descubre teléfonos, tabletas y accesorios Galaxy.",
+      "links": [
+        { "label": "Teléfonos celulares", "href": "#moviles" },
+        { "label": "Tabletas", "href": "#moviles" },
+        { "label": "Galaxy Note", "href": "#moviles" },
+        { "label": "Accesorios para teléfonos móviles", "href": "#moviles" },
+        { "label": "Portátiles", "href": "#informatica" },
+        { "label": "Chromebook", "href": "#informatica" }
+      ]
+    },
+    {
+      "id": "photo",
+      "title": "Foto",
+      "description": "Explora cámaras y videocámaras para capturar cada momento.",
+      "links": [
+        { "label": "Cámaras", "href": "#fotografia" },
+        { "label": "Videocámaras", "href": "#fotografia" }
+      ]
+    },
+    {
+      "id": "computing",
+      "title": "Informática",
+      "description": "Encuentra portátiles, monitores, impresoras y almacenamiento.",
+      "links": [
+        { "label": "Portátiles", "href": "#informatica" },
+        { "label": "Chromebook", "href": "#informatica" },
+        { "label": "Monitores", "href": "#informatica" },
+        { "label": "Impresoras", "href": "#informatica" },
+        { "label": "Memoria y almacenamiento", "href": "#informatica" }
+      ]
+    },
+    {
+      "id": "appliances",
+      "title": "Electrodomésticos",
+      "description": "Conoce productos Samsung para cada espacio del hogar.",
+      "links": [
+        { "label": "Lavadoras y secadoras", "href": "#hogar" },
+        { "label": "Refrigeradores", "href": "#hogar" },
+        { "label": "Estufas", "href": "#hogar" },
+        { "label": "Microondas", "href": "#hogar" },
+        { "label": "Lavavajillas", "href": "#hogar" },
+        { "label": "Iluminación LED", "href": "#hogar" }
+      ]
+    }
+  ],
+  "productMenu": {
+    "categories": [
+      {
+        "title": "TV + video",
+        "links": [
+          { "label": "Televisores", "href": "#televisores" },
+          { "label": "Reproductores Blu-ray y DVD", "href": "#televisores" },
+          { "label": "Sistemas de cine en casa", "href": "#televisores" }
+        ]
+      },
+      {
+        "title": "Productos",
+        "links": [
+          { "label": "Teléfonos móviles", "href": "#moviles" },
+          { "label": "Tabletas", "href": "#moviles" },
+          { "label": "Galaxy Note", "href": "#moviles" },
+          { "label": "Portátiles", "href": "#informatica" },
+          { "label": "Dispositivos Chrome", "href": "#informatica" },
+          { "label": "Reproductores multimedia", "href": "#televisores" },
+          { "label": "Cámara Galaxy", "href": "#fotografia" }
+        ]
+      },
+      {
+        "title": "Foto",
+        "links": [
+          { "label": "Cámaras", "href": "#fotografia" },
+          { "label": "Cámara Galaxy", "href": "#fotografia" },
+          { "label": "Videocámaras", "href": "#fotografia" },
+          { "label": "Tarjetas SD", "href": "#fotografia" }
+        ]
+      },
+      {
+        "title": "Informática",
+        "links": [
+          { "label": "Portátiles", "href": "#informatica" },
+          { "label": "Ordenadores todo en uno", "href": "#informatica" },
+          { "label": "Tabletas", "href": "#informatica" },
+          { "label": "Dispositivos Chrome", "href": "#informatica" },
+          { "label": "Monitores", "href": "#informatica" },
+          { "label": "Impresoras", "href": "#informatica" },
+          { "label": "Memoria y almacenamiento", "href": "#informatica" }
+        ]
+      },
+      {
+        "title": "Electrodomésticos",
+        "links": [
+          { "label": "Lavadoras y secadoras", "href": "#hogar" },
+          { "label": "Refrigeradores", "href": "#hogar" },
+          { "label": "Microondas", "href": "#hogar" },
+          { "label": "Lavavajillas", "href": "#hogar" },
+          { "label": "Cocinas", "href": "#hogar" },
+          { "label": "Aspiradoras", "href": "#hogar" },
+          { "label": "Iluminación LED", "href": "#hogar" }
+        ]
+      },
+      {
+        "title": "Accesorios",
+        "links": [
+          { "label": "Accesorios para TV", "href": "#televisores" },
+          { "label": "Accesorios para móviles", "href": "#moviles" },
+          { "label": "Accesorios para tabletas", "href": "#moviles" },
+          { "label": "Tóner y suministros para impresoras", "href": "#informatica" },
+          { "label": "Accesorios para portátiles", "href": "#informatica" },
+          { "label": "Accesorios para cámaras", "href": "#fotografia" },
+          { "label": "Más accesorios", "href": "#tienda" }
+        ]
+      }
+    ],
+    "helpTitle": "¿En qué podemos ayudarte?",
+    "helpLinks": [
+      { "label": "Buscar soporte del producto", "href": "#soporte" },
+      { "label": "Registra tu producto", "href": "#registro" },
+      { "label": "Obtener descargas", "href": "#guias" },
+      { "label": "Beneficios del producto", "href": "#beneficios" },
+      { "label": "Contáctanos", "href": "#contacto" }
+    ],
+    "recentTitle": "Vistos recientemente"
+  },
+  "connectedLifeMenu": {
+    "links": [
+      { "label": "Dispositivos conectados", "href": "#conecta" },
+      { "label": "Aplicaciones de TV y Blu-ray", "href": "#videos" },
+      { "label": "AllShare Play", "href": "#conecta" }
+    ]
+  },
+  "twitterPanel": {
+    "title": "Twitter",
+    "subtitle": "Nuestro último tuit de @SamsungTweets",
+    "latestMessage": "Cargando...",
+    "trendsTitle": "¿Qué es tendencia?",
+    "trendsHint": "Selecciona temas para debatir.",
+    "topics": [
+      "GSII",
+      "GalaxyNexus",
+      "GalaxyTab",
+      "Serie 7",
+      "MV800",
+      "SmartTV",
+      "GalaxyNoteII",
+      "SmartWindow",
+      "GalaxyNote",
+      "GalaxySIII"
+    ],
+    "accountsTitle": "Cuentas oficiales",
+    "accountsHint": "Selecciona las cuentas a las que enviar un tuit.",
+    "officialAccounts": [
+      { "handle": "@SamsungTweets", "mark": "S" },
+      { "handle": "@SamsungMobileUS", "mark": "M" },
+      { "handle": "@SamsungSupport", "mark": "S" },
+      { "handle": "@GalaxySSupport", "mark": "G" }
+    ],
+    "teamTitle": "Equipo de Samsung",
+    "teamHint": "Selecciona a los miembros del equipo a quienes enviar un tuit.",
+    "teamMembers": [
+      { "handle": "@SamsungEsteban", "initials": "SE" },
+      { "handle": "@SamsungCarla", "initials": "SC" },
+      { "handle": "@SamsungMyles", "initials": "SM" },
+      { "handle": "@SamsungJohn", "initials": "SJ" },
+      { "handle": "@SamsungJessica", "initials": "SJ" }
+    ],
+    "composeTitle": "¡Envíanos un tuit!",
+    "composeText": "#Samsung"
+  },
+  "buzzPanel": {
+    "title": "Buzz about Samsung",
+    "subtitle": "Artículos, reseñas e historias sobre Samsung procedentes de fuentes de noticias fiables.",
+    "readMore": "Leer más",
+    "featuredArticles": [
+      {
+        "title": "Samsung Galaxy S III",
+        "summary": "Un teléfono de pantalla amplia con nuevas herramientas para compartir contenido y guardar tus mejores momentos.",
+        "detailsLabel": "Operadores GS III:",
+        "details": "Verizon | AT&T | T-Mobile | Sprint",
+        "visual": "phone-pair",
+        "sourcePrefix": "De:",
+        "source": "TECH",
+        "href": "#moviles"
+      },
+      {
+        "title": "Aplicaciones para el S Pen de Galaxy Note",
+        "summary": "Encuentra herramientas creativas y útiles para aprovechar el lápiz digital y organizar tus ideas.",
+        "visual": "app-store",
+        "source": "TDG",
+        "href": "#moviles"
+      }
+    ],
+    "relatedArticles": [
+      {
+        "title": "Samsung Serie 9: diseño fino y alto rendimiento",
+        "summary": "Una mirada a la nueva generación de portátiles.",
+        "visual": "laptop",
+        "source": "REVIEWS",
+        "href": "#informatica"
+      },
+      {
+        "title": "¿Puede un smartphone soportar el frío?",
+        "summary": "Pruebas de uso en temperaturas bajas.",
+        "visual": "phone",
+        "source": "MOBILE",
+        "href": "#moviles"
+      },
+      {
+        "title": "Primer vistazo a Galaxy Note y sus accesorios",
+        "summary": "Diseño y funciones para descubrir.",
+        "visual": "box",
+        "source": "GADGETS",
+        "href": "#moviles"
+      },
+      {
+        "title": "Televisores inteligentes, protagonistas del CES",
+        "summary": "Nuevas formas de explorar contenido en casa.",
+        "visual": "tv",
+        "source": "TODAY",
+        "href": "#televisores"
+      },
+      {
+        "title": "Un recorrido por las novedades de Samsung en CES",
+        "summary": "Tecnología y productos presentados en el evento.",
+        "visual": "booth",
+        "source": "NEWS",
+        "href": "#tienda"
+      }
+    ]
+  },
+  "reviewsPanel": {
+    "title": "Reseñas de Samsung",
+    "subtitle": "Opiniones y análisis de productos Samsung para ayudarte a elegir.",
+    "readMore": "Leer más",
+    "featuredArticles": [
+      {
+        "title": "Samsung Galaxy S III",
+        "summary": "Diseño cómodo, cámara rápida y rendimiento fluido hacen que este teléfono destaque en el uso diario.",
+        "detailsLabel": "Valoración de usuarios:",
+        "details": "4.5 / 5 · 2.814 opiniones",
+        "rating": 4.5,
+        "visual": "phone-pair",
+        "sourcePrefix": "De:",
+        "source": "USUARIOS",
+        "href": "#moviles"
+      },
+      {
+        "title": "Galaxy Note: mucho más que una pantalla grande",
+        "summary": "El lápiz S Pen aporta funciones prácticas para escribir, dibujar y organizar tus ideas.",
+        "rating": 4.4,
+        "visual": "app-store",
+        "source": "ANÁLISIS",
+        "href": "#moviles"
+      }
+    ],
+    "relatedArticles": [
+      {
+        "title": "Samsung Serie 9: ligero y listo para trabajar",
+        "summary": "Pantalla nítida y teclado cómodo para el día a día.",
+        "rating": 4.6,
+        "visual": "laptop",
+        "source": "RESEÑA",
+        "href": "#informatica"
+      },
+      {
+        "title": "Galaxy S III en el uso cotidiano",
+        "summary": "Cámara, autonomía y rendimiento en una sola prueba.",
+        "rating": 4.3,
+        "visual": "phone",
+        "source": "USUARIOS",
+        "href": "#moviles"
+      },
+      {
+        "title": "Galaxy Note y el valor del S Pen",
+        "summary": "Escritura digital y herramientas para tomar notas.",
+        "rating": 4.5,
+        "visual": "box",
+        "source": "ANÁLISIS",
+        "href": "#moviles"
+      },
+      {
+        "title": "Smart TV: una experiencia conectada",
+        "summary": "Funciones inteligentes y calidad de imagen en casa.",
+        "rating": 4.2,
+        "visual": "tv",
+        "source": "RESEÑA",
+        "href": "#televisores"
+      },
+      {
+        "title": "Galaxy Tab: pantalla grande para compartir",
+        "summary": "Una tableta versátil para leer, ver contenido y navegar.",
+        "rating": 4.4,
+        "visual": "tablet",
+        "source": "USUARIOS",
+        "href": "#moviles"
+      }
+    ]
+  },
+  "photosPanel": {
+    "title": "Fotos",
+    "photoLabel": "En esta foto",
+    "galleryTitle": "Ver más fotos como esta",
+    "visitLabel": "See it",
+    "photos": [
+      {
+        "image": "./xFinalDiseño/images/ces-samsung-tv.svg",
+        "alt": "Detalle de un televisor Samsung expuesto en el CES 2012",
+        "title": "Samsung en el CES 2012",
+        "description": "¡Visita flickr.com/samsungusa para ver de cerca toda la acción de Samsung en el CES 2012!",
+        "href": "https://www.flickr.com/photos/samsungusa/"
+      },
+      {
+        "image": "./xFinalDiseño/images/ces-display.svg",
+        "alt": "Pantalla azul interactiva en una exhibición de tecnología",
+        "title": "Innovación en pantalla",
+        "description": "Descubre las nuevas experiencias y tecnologías presentadas por Samsung en Las Vegas.",
+        "href": "https://www.flickr.com/photos/samsungusa/"
+      },
+      {
+        "image": "./xFinalDiseño/images/ces-washers.svg",
+        "alt": "Lavadoras Samsung exhibidas en un espacio de exposición",
+        "title": "Diseño para el hogar",
+        "description": "Conoce las novedades para el hogar presentadas durante el CES 2012.",
+        "href": "https://www.flickr.com/photos/samsungusa/"
+      },
+      {
+        "image": "./xFinalDiseño/images/ces-showcase.svg",
+        "alt": "Estación interactiva Samsung con pantalla y productos",
+        "title": "Tecnología interactiva",
+        "description": "Explora de cerca las experiencias interactivas del stand de Samsung.",
+        "href": "https://www.flickr.com/photos/samsungusa/"
+      },
+      {
+        "image": "./xFinalDiseño/images/ces-visitors.svg",
+        "alt": "Visitantes recorriendo un stand de tecnología",
+        "title": "Ideas que conectan",
+        "description": "Una mirada a las personas y las ideas que dieron vida a la feria.",
+        "href": "https://www.flickr.com/photos/samsungusa/"
+      },
+      {
+        "image": "./xFinalDiseño/images/ces-smart-tv.svg",
+        "alt": "Pantalla de televisión con una interfaz colorida en una feria",
+        "title": "Smart TV en el CES",
+        "description": "Mira cómo la televisión conectada abre nuevas formas de disfrutar contenido.",
+        "href": "https://www.flickr.com/photos/samsungusa/"
+      }
+    ]
+  },
+  "videos": [
+    {
+      "title": "Tus ideas, siempre contigo",
+      "theme": "card-blue",
+      "visualClass": "tablet",
+      "visual": ""
+    },
+    {
+      "title": "Un día en movimiento",
+      "theme": "card-slate",
+      "visualClass": "city",
+      "visual": ""
+    },
+    {
+      "title": "Momentos para compartir",
+      "theme": "card-coral",
+      "visualClass": "people",
+      "visual": "✦"
+    },
+    {
+      "title": "Inspírate y crea",
+      "theme": "card-lilac",
+      "visualClass": "hand",
+      "visual": "✳"
+    },
+    {
+      "title": "Ideas que conectan",
+      "theme": "card-mint",
+      "visualClass": "shapes",
+      "visual": "N"
+    },
+    {
+      "title": "Un mundo por explorar",
+      "theme": "card-gold",
+      "visualClass": "game",
+      "visual": "✧"
+    }
+  ]
+}
